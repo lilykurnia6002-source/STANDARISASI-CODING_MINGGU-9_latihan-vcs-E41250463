@@ -1,0 +1,44 @@
+====================================================================
+1. FILE: README.md
+====================================================================
+# Latihan Version Control - Lili Kurnia Putri
+
+## Informasi Mahasiswa
+- **Nama:** Lili Kurnia Putri
+- **NIM:** E41250463
+- **Kelas:** B
+- **Mata Kuliah:** Standarisasi Coding
+
+## Deskripsi Proyek
+Repository ini dibuat untuk memenuhi Tugas 1 mata kuliah Standarisasi Coding tentang Pengenalan Version Control dan Git.
+
+## Tujuan
+- Memahami alur kerja dasar Git (init, add, commit, log)
+- Menerapkan standar penulisan commit message (Conventional Commits)
+- Menggunakan `.gitignore` untuk mengecualikan file tertentu
+
+## Riwayat Pengembangan
+1. Commit 1: Membuat README awal
+2. Commit 2: Menambahkan .gitignore
+3. Commit 3: Menambahkan bagian riwayat pengembangan
+
+====================================================================
+2. FILE: .gitignore
+====================================================================
+*.tmp
+node_modules/
+
+====================================================================
+3. PERINTAH GIT BASH
+====================================================================
+git init
+git add README.md
+git commit -m "docs: menambahkan README dengan informasi mahasiswa"
+git add .gitignore
+git commit -m "chore: menambahkan .gitignore untuk file tmp dan node_modules"
+git add README.md
+git commit -m "docs: menambahkan bagian riwayat pengembangan pada README"
+echo "data sementara" > coba.tmp
+mkdir node_modules && echo "dummy" > node_modules/dummy.txt
+git status
+git log --oneline --graph --all
